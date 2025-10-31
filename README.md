@@ -30,7 +30,7 @@ Program reads from `INPUT.DAT` and writes to `OUTPUT.DAT` in the project root.
 
 ### Verify against reference output
 ```bash
-diff -u test/EXPECTED_OUTPUT.DAT OUTPUT.DAT || true
+diff -u EXPECTED_OUTPUT.DAT OUTPUT.DAT || true
 ```
 
 Expected sample output format (space-separated):
